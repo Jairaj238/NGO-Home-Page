@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Helping Hands NGO</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <div class="navbar">
+      <h1>Helping Hands NGO</h1>
+      <ul>
+        <li><a href="#home" class="hov">Home</a></li>
+        <li><a href="#about" class="hov">About</a></li>
+        <li><a href="#volunteer" class="hov">Volunteer</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <section class="hero" id="home">
+    <h1>Make a Difference Today</h1>
+    <p>Join us in bringing positive change to communities in need.</p>
+    <a href="#volunteer" class="vol">Become a Volunteer</a>
+  </section>
+
+  <section id="about">
+    <h2>About Us</h2>
+    <p>
+      Helping Hands NGO is dedicated to supporting underprivileged communities
+      by providing essential services, education, and healthcare. We believe in
+      empowering individuals through compassion and community-driven efforts.
+    </p>
+  </section>
+
+  <section id="volunteer">
+    <h2>Volunteer With Us</h2>
+    <form onsubmit="submitForm(event)">
+      <input type="text" name="name" placeholder="Full Name" required />
+      <input type="email" name="email" placeholder="Email Address" required />
+      <textarea name="message" rows="5" placeholder="Why do you want to volunteer?" required></textarea>
+      <button type="submit">Submit</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Helping Hands NGO. All rights reserved.</p>
+  </footer>
+
+  <script>
+    function submitForm(event) {
+      event.preventDefault();
+      alert('Thank you for volunteering!');
+      event.target.reset();
+    }
+  </script>
+
+</body>
+</html>
